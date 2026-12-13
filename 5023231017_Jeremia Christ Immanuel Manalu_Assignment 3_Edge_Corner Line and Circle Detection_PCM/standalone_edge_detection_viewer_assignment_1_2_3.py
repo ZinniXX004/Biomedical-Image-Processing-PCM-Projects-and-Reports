@@ -1398,7 +1398,7 @@ class MainWindow(QMainWindow):
     def _build_ui(self):
         # ── CUSTOM BACKGROUND SETUP ──
         base_dir = os.path.dirname(os.path.abspath(__file__))
-        self.custom_bg_path = os.path.join(base_dir, "Stultifera Navis.jpg")   
+        self.custom_bg_path = os.path.join(base_dir, "background.jpg")   
         
         self.bg_widget = BackgroundWidget(
             image_path=self.custom_bg_path,
